@@ -1,0 +1,125 @@
+﻿
+@model HomeViewModels
+    <main>
+        <section id="hero">
+            <div class="container">
+                <p class="amatic">100% Fresh & Organic Foods</p>
+                <p class="yazi">We deliver organic vegetables & fruits</p>
+                <button>View Details</button>
+            </div>
+        </section>
+        <section id="heroCard">
+            <div class="container">
+                <div class="cards">
+                    <div class="card">
+                        <i class="fa-solid fa-truck"></i>
+                        <strong>Free Shipping</strong>
+                        <span>On order over $100</span>
+                    </div>
+                    <div class="card">
+                        <i class="fa-solid fa-carrot"></i>
+                        <strong>Free Shipping</strong>
+                        <span>On order over $100</span>
+                    </div>
+                    <div class="card">
+                        <i class="fa-solid fa-medal"></i>
+                        <strong>Free Shipping</strong>
+                        <span>On order over $100</span>
+                    </div>
+                    <div class="card">
+                        <i class="fa-solid fa-people-carry-box"></i>
+                        <strong>Free Shipping</strong>
+                        <span>On order over $100</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="featured">
+            <div class="container">
+                <div class="top">
+                    <span>Featured Products</span>
+                    <h2>Our Products</h2>
+                    <p>
+                        Far far away, behind the word mountains, far from the countries
+                        Vokalia and Consonantia
+                    </p>
+                </div>
+                <div class="bottom">
+                @foreach(var item in Model.Products)
+                {
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/images/@item.ProductImages.FirstOrDefault().ImgUrl" alt="" />
+                        </div>
+                        <div class="yazi">
+                            <b>@item.Category.Name</b>
+                            <span><del>$@item.OldPrice</del></span>
+                            <span>$@item.NewPrice</span>
+                        </div>
+                        <div class="btn">
+                            <button><i class="fa-solid fa-bars"></i></button>
+                            <button><i class="fa-solid fa-cart-shopping"></i></button>
+                            <button><i class="fa-regular fa-heart"></i></button>
+                        </div>
+                    </div>
+                }
+            
+                </div>
+            </div>
+        </section>
+        <section id="testimony">
+            <div class="container">
+                <div class="top">
+                    <span>Testimony</span>
+                    <h2>Our satisfied customer says</h2>
+                    <p>
+                        Far far away, behind the word mountains, far from the countries
+                        Vokalia and Consonantia, there live the blind texts. Separated
+                        they live in
+                    </p>
+                </div>
+                <div class="bottom">
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/images/person_1 (3).jpg" alt="" />
+                        </div>
+                        <div class="yazi">
+                            <p>
+                                Far far away, behind the word mountains, far from the
+                                countries Vokalia and Consonantia, there live the blind texts.
+                            </p>
+                            <b>Garreth Smith</b>
+                            <span>UI Designer</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/images/person_1 (3).jpg" alt="" />
+                        </div>
+                        <div class="yazi">
+                            <p>
+                                Far far away, behind the word mountains, far from the
+                                countries Vokalia and Consonantia, there live the blind texts.
+                            </p>
+                            <b>Garreth Smith</b>
+                            <span>UI Designer</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="img">
+                            <img src="~/assets/images/person_1 (3).jpg" alt="" />
+                        </div>
+                        <div class="yazi">
+                            <p>
+                                Far far away, behind the word mountains, far from the
+                                countries Vokalia and Consonantia, there live the blind texts.
+                            </p>
+                            <b>Garreth Smith</b>
+                            <span>UI Designer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+

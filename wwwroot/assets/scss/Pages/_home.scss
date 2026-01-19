@@ -1,0 +1,503 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  width: 100%;
+  .container {
+    width: 100%;
+    .top {
+      width: 100%;
+      background-color: rgb(130, 174, 70);
+      padding: 5px 0;
+      .topAlt {
+        width: 75%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0 auto;
+        span {
+          font-family: $poppins;
+          font-size: 11px;
+          font-weight: 400;
+          color: white;
+        }
+      }
+    }
+    .bottom {
+      width: 75%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0 auto;
+      padding: 10px 0;
+      strong {
+        font-family: $poppins;
+        font-size: 20px;
+        font-weight: 800;
+        color: rgb(130, 174, 70);
+      }
+      nav {
+        width: 40%;
+        ul {
+          list-style: none;
+
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          a {
+            text-decoration: none;
+            font-family: $poppins;
+            font-size: 11px;
+            font-weight: 400;
+            color: black;
+          }
+        }
+      }
+      .icon {
+        display: none;
+      }
+    }
+  }
+}
+#hero {
+  width: 100%;
+  height: 90vh;
+  background-image: url(/assets/images/bg_2.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .container {
+    width: 60%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+    p {
+      font-family: $poppins;
+      font-size: 12px;
+      font-weight: 300;
+      color: white;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .amatic {
+      font-family: $amatic;
+      font-size: 100px;
+      line-height: 100px;
+      color: white;
+    }
+    button {
+      width: 15%;
+      padding: 10px 0;
+      margin: 0 auto;
+      font-family: $poppins;
+      font-size: 14px;
+      font-weight: 400;
+      color: white;
+      background-color: rgb(130, 174, 70);
+      border: 1px solid rgb(130, 174, 70);
+      border-radius: 40px;
+      &:hover {
+        background-color: transparent;
+      }
+    }
+  }
+}
+#heroCard {
+  width: 100%;
+  margin: 20px 0;
+  .container {
+    width: 75%;
+    margin: 0 auto;
+    .cards {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      .card {
+        width: 23%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        i {
+          font-size: 50px;
+          color: rgb(130, 174, 70);
+          padding: 20px;
+        }
+        strong {
+          font-family: $poppins;
+          font-size: 15px;
+          font-weight: 500;
+          color: black;
+          text-transform: uppercase;
+        }
+        span {
+          font-family: $poppins;
+          font-size: 12px;
+          font-weight: 300;
+          color: rgba(0, 0, 0, 0.5);
+          text-transform: uppercase;
+        }
+      }
+    }
+  }
+}
+#featured {
+  width: 100%;
+  margin: 20px 0;
+  .container {
+    width: 75%;
+    margin: 0 auto;
+    .top {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      span {
+        font-family: $poppins;
+        font-size: 15px;
+        font-weight: 300;
+        color: rgb(130, 174, 70);
+        text-transform: uppercase;
+      }
+      h2 {
+        font-family: $poppins;
+        font-size: 40px;
+        font-weight: 800;
+        color: black;
+        text-transform: uppercase;
+      }
+      p {
+        font-family: $poppins;
+        font-size: 15px;
+        font-weight: 300;
+        color: grey;
+      }
+    }
+    .bottom {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      .card {
+        width: 23%;
+        &:hover .btn {
+          visibility: visible;
+        }
+        &:hover span {
+          visibility: hidden;
+        }
+        .img {
+          width: 100%;
+          img {
+            width: 100%;
+          }
+        }
+        .yazi {
+          text-align: center;
+          width: 100%;
+          b {
+            display: block;
+            font-size: 14px;
+            font-weight: 300;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+          }
+          span {
+            font-family: $poppins;
+            font-size: 15px;
+            font-weight: 300;
+            color: rgb(130, 174, 70);
+            text-transform: uppercase;
+          }
+          del {
+            color: grey;
+          }
+        }
+        .btn {
+          width: 50%;
+          margin: 0 auto;
+          visibility: hidden;
+          button {
+            padding: 10px;
+            border: 1px solid rgb(130, 174, 70);
+            background-color: rgb(130, 174, 70);
+            color: white;
+            border-radius: 50%;
+          }
+        }
+      }
+    }
+  }
+}
+#testimony {
+  width: 100%;
+  margin: 32px 0;
+  .container {
+    width: 75%;
+    margin: 0 auto;
+    .top {
+      width: 100%;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      span {
+        font-family: $poppins;
+        font-size: 15px;
+        font-weight: 300;
+        color: rgb(130, 174, 70);
+        text-transform: uppercase;
+      }
+      h2 {
+        font-family: $poppins;
+        font-size: 40px;
+        font-weight: 800;
+        color: black;
+        text-transform: uppercase;
+      }
+      p {
+        font-family: $poppins;
+        font-size: 15px;
+        font-weight: 300;
+        color: grey;
+      }
+    }
+    .bottom {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      margin: 20px 0;
+      .card {
+        text-align: center;
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        .img {
+          width: 40%;
+          margin: 0 auto;
+          img {
+            width: 100%;
+            border-radius: 50%;
+          }
+        }
+        p {
+          font-family: $poppins;
+          font-size: 15px;
+          font-weight: 300;
+          color: grey;
+        }
+        b {
+          font-family: $poppins;
+          font-size: 20px;
+          color: rgb(67, 66, 66);
+          text-transform: uppercase;
+          display: block;
+        }
+      }
+    }
+  }
+}
+footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+}
+@media screen and (min-width: 300px) and (max-width: 576px) {
+  header {
+    width: 100%;
+    height: auto;
+    .container {
+      width: 100%;
+      height: auto;
+      .top {
+        display: none;
+      }
+      .bottom {
+        width: 90%;
+        height: auto;
+        nav {
+          display: none;
+        }
+        .icon {
+          display: block;
+        }
+      }
+    }
+  }
+  #hero {
+    width: 100%;
+    height: 70vh;
+    .container {
+      width: 90%;
+      height: auto;
+      .amatic {
+        font-size: 50px;
+        line-height: 50px;
+      }
+      button {
+        width: 50%;
+      }
+    }
+  }
+  #heroCard {
+    width: 100%;
+    height: auto;
+    .container {
+      width: 90%;
+      height: auto;
+      .cards {
+        width: 100%;
+        height: auto;
+        flex-wrap: wrap;
+        .card {
+          width: 45%;
+        }
+      }
+    }
+  }
+  #featured {
+    width: 100%;
+    height: auto;
+    .container {
+      width: 100%;
+      height: auto;
+      .top {
+        width: 100%;
+      }
+      .bottom {
+        width: 100%;
+        height: auto;
+        .card {
+          width: 100%;
+          height: auto;
+        }
+      }
+    }
+  }
+  #testimony {
+    width: 100%;
+    height: auto;
+    .container {
+      width: 100%;
+      height: auto;
+      .top {
+        width: 100%;
+        height: auto;
+      }
+      .bottom {
+        width: 100%;
+        height: auto;
+        .card {
+          width: 100%;
+          height: auto;
+        }
+      }
+    }
+  }
+}
+@media screen and (min-width: 576px) and (max-width: 768px) {
+  header {
+    width: 100%;
+    height: auto;
+    .container {
+      width: 100%;
+      height: auto;
+      .top {
+        display: none;
+      }
+      .bottom {
+        width: 90%;
+        height: auto;
+        nav {
+          display: none;
+        }
+        .icon {
+          display: block;
+        }
+      }
+    }
+  }
+  #hero {
+    width: 100%;
+    height: 70vh;
+    .container {
+      width: 90%;
+      height: auto;
+      .amatic {
+        font-size: 50px;
+        line-height: 50px;
+      }
+      button {
+        width: 50%;
+      }
+    }
+  }
+  #heroCard {
+    width: 100%;
+    height: auto;
+    .container {
+      width: 90%;
+      height: auto;
+      .cards {
+        width: 100%;
+        height: auto;
+        flex-wrap: wrap;
+        .card {
+          width: 25%;
+        }
+      }
+    }
+  }
+  #featured {
+    width: 100%;
+    height: auto;
+    .container {
+      width: 100%;
+      height: auto;
+      .top {
+        width: 100%;
+      }
+      .bottom {
+        width: 100%;
+        height: auto;
+        .card {
+          width: 45%;
+          height: auto;
+        }
+      }
+    }
+  }
+  #testimony {
+    width: 100%;
+    height: auto;
+    .container {
+      width: 100%;
+      height: auto;
+      .top {
+        width: 100%;
+        height: auto;
+      }
+      .bottom {
+        width: 100%;
+        height: auto;
+        .card {
+          width: 45%;
+          height: auto;
+        }
+      }
+    }
+  }
+}
